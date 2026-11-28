@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Relojoaria Seculus</title>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <link rel="stylesheet" href="seculus.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+
+        <h1>SECULUS</h1>
+
+        <nav class="menu">
+            <a href="#inicio">Início</a>
+            <a href="#relogios">Relógios</a>
+            <a href="#compras">Minhas compras</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+    </header>
+
+
+    <!-- BANNER PRINCIPAL -->
+    <main>
+
+        <section class="banner" id="inicio">
+
+            <div class="conteudo-banner">
+
+                <h2>O tempo é seu.</h2>
+
+                <p>
+                    Descubra relógios que combinam elegância,
+                    qualidade e personalidade.
+                </p>
+
+                <a href="#relogios" class="botao">
+                    Conheça os modelos
+                </a>
+
+            </div>
+
+            <div class="imagem-banner">
+
+                <img src="https://timepiecetradingllc.com/cdn/shop/articles/Rolex_Oyster_Turns_100_Here_s_Why_This_Anniversary_Matters_78ff8ff1-d42f-4a8f-9f10-725bdaec245b.jpg?v=1776289038"
+                     alt="Relógio de pulso elegante">
+
+            </div>
+        </section>
+
+
+
+
+
+<section class="relogios" id="relogios">
+
+    <h2>Nossos Relógios</h2>
+    <p class="descricao-secao">Encontre o modelo ideal para você.</p>
+
+    <div class="grade-relogios">
+
+        <div class="produto" data-produto="Relógio Clássico" data-preco="299.90">
+            <img src="https://www.withwatch.net/assets/img/product-classic.jpg" alt="Relógio masculino">
+            <h3>Relógio Clássico</h3>
+            <p>Design elegante com pulseira de aço inoxidável.</p>
+            <span>R$ 299,90</span>
+            <button class="btn-comprar">Comprar</button>
+        </div>
+
+        <div class="produto" data-produto="Relógio Moderno" data-preco="349.90">
+            <img src="https://wardrobecrush.com/cdn/shop/files/71Y8a6NcIbL.jpg?v=1757312780&width=1200" alt="Relógio moderno">
+            <h3>Relógio Moderno</h3>
+            <p>Estilo moderno para todas as ocasiões.</p>
+            <span>R$ 349,90</span>
+            <button class="btn-comprar">Comprar</button>
+        </div>
+
+        <div class="produto" data-produto="Relógio Esportivo" data-preco="259.90">
+            <img src="https://www.h2hubwatches.com/cdn/shop/files/NF8076SWS.jpg?v=1773473068&width=3000" alt="Relógio esportivo">
+            <h3>Relógio Esportivo</h3>
+            <p>Visual esportivo e resistente.</p>
+            <span>R$ 259,90</span>
+            <button class="btn-comprar">Comprar</button>
+        </div>
+
+        <div class="produto" data-produto="Relógio Delicado" data-preco="319.90">
+            <img src="https://cdn2.jomashop.com/media/catalog/product/cache/98ca67929213f9183edec1de84c1d1ac/m/i/michael-kors-darci-quartz-crystal-mother-of-pearl-dial-ladies-watch-mk4519.jpg?width=800&height=800" alt="Relógio feminino">
+            <h3>Relógio Delicado</h3>
+            <p>Elegância e sofisticação em cada detalhe.</p>
+            <span>R$ 319,90</span>
+            <button class="btn-comprar">Comprar</button>
+        </div>
+
+        <div class="produto" data-produto="Relógio Dourado" data-preco="399.90">
+            <img src="https://images.openai.com/static-rsc-4/IWvCOSh2VqmwHjnO8uD8ioKVErqTwSymIO3tgLNC-qpng9X6rR7dCuTaBE0c-xxVUR52iyLHkL8CoaCAt-xlB5f8mxXaaw7Z2tpu_DogYaYZnVQwqdxWIIDhybfFbCgBN_G3nLR2ixi-8I-i935hmUCa_iY5V1Gmx0gCr2nSjNoNpG8facEZMwJz2dRVbj7R?purpose=fullsize" alt="Relógio dourado">
+            <h3>Relógio Dourado</h3>
+            <p>Acabamento dourado com design sofisticado.</p>
+            <span>R$ 399,90</span>
+            <button class="btn-comprar">Comprar</button>
+        </div>
+
+        <div class="produto" data-produto="Relógio Minimalista" data-preco="279.90">
+            <img src="https://images.openai.com/static-rsc-4/v_DRH0P0SP3WlWqHzqt6HpRdrkV2ExSAczq3NG3Vf-W6hGhlmyxa2pB5dSN7BaFK8heoGiDjYAvBl2DfRDH-JoQQ9FhNDjgwB0Mg9meSxpd8Av1YVGe_Fa2cAx5lT_VYr10a3T3Y6reqiQW5V1_jgVNdTODXhROnasb2tVpDPMtfjbZEU9RhUqddqvW9DFbT?purpose=fullsize" alt="Relógio minimalista">
+            <h3>Relógio Minimalista</h3>
+            <p>Visual simples e elegante.</p>
+            <span>R$ 279,90</span>
+            <button class="btn-comprar">Comprar</button>
+        </div>
+
+        <div class="produto" data-produto="Relógio Infantil" data-preco="149.90">
+            <img src="https://www.kidswatches.co.nz/cdn/shop/files/Image_5dfacd3f-78db-4cd3-b014-3ffe34bab2a6_525x@2x.progressive.jpg?v=1790051602" alt="Relógio infantil">
+            <h3>Relógio Infantil</h3>
+            <p>Modelo divertido e confortável.</p>
+            <span>R$ 149,90</span>
+            <button class="btn-comprar">Comprar</button>
+        </div>
+
+        <div class="produto" data-produto="Relógio Premium" data-preco="499.90">
+            <img src="https://images.unsplash.com/photo-1703505841379-2f863b201212?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Relógio premium">
+            <h3>Relógio Premium</h3>
+            <p>Acabamento refinado e visual exclusivo.</p>
+            <span>R$ 499,90</span>
+            <button class="btn-comprar">Comprar</button>
+        </div>
+
+        <div class="produto" data-produto="Relógio Casual" data-preco="229.90">
+            <img src="https://images.unsplash.com/photo-1461141346587-763ab02bced9?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxM3A3fDA%3D" alt="Relógio casual">
+            <h3>Relógio Casual</h3>
+            <p>Perfeito para acompanhar sua rotina.</p>
+            <span>R$ 229,90</span>
+            <button class="btn-comprar">Comprar</button>
+        </div>
+
+    </div>
+</section>
+
+
+    
+<section class="compras" id="compras">
+
+    <h2>Minhas Compras</h2>
+    <p class="descricao-secao">Confira os produtos que você comprou.</p>
+
+    <div class="lista-compras">
+
+        <table class="tabela-compras">
+
+            <thead>
+                <tr>
+                    <th>Produto</th>
+                    <th>Preço</th>
+                    <th>Data da compra</th>
+                </tr>
+            </thead>
+
+            <tbody id="corpo-compras">
+                <tr>
+                    <td colspan="3">Carregando compras...</td>
+                </tr>
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+    </main>
+    <script src="seculus.js"></script>
+
+
+
+        <footer class="rodape" id="contato">
+        
+            <div class="informacoes-contato">
+                <p>&copy; <span>2024 Relojoaria Seculus</span></p>
+                <pre>           Todos os direitos reservados.</pre>
+            </div>
+
+            <div class="informacoes-contato">
+                <span><p>Contato: </p></span>
+                <p>Email: contato@relojoariaseculus.com.br</p>
+                <p>Telefone: (11) 1234-5678</p>
+            </div>
+        </footer>
+</body>
+
+</html>
